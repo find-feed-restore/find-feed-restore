@@ -6,6 +6,13 @@ import {
 } from "@/components/home-sections";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+
+// The homepage's canonical lives here, not in the root layout, so pages that
+// don't set their own (such as the 404 page) don't claim to be the homepage.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const organizationSchema = {

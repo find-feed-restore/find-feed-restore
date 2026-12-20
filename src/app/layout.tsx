@@ -29,7 +29,6 @@ export const metadata: Metadata = {
   title: "Find Feed Restore - Housing for Central Florida Families",
   description:
     "Find, Feed & Restore is a Central Florida nonprofit helping homeless families with children find housing, financial stability, counseling, and hope.",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",
